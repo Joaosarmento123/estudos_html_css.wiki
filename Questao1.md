@@ -7,11 +7,11 @@
 <td>Dependentes</td>
 </tr>
 <tr>
-<td>Adriano silva</td>
+<td>Adriano Silva</td>
 <td>Alexandre Rabello da Silva</td>
 </tr>
 <tr>
-<td>Alan Carrlos Francisco</td>
+<td>Alan Carlos Francisco</td>
 <td></td>
 </tr>
 
