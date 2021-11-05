@@ -16,8 +16,8 @@
 </tr>
 
 <tr>
-<td>Antonio LUiz bastos </td>
-<td>Antonio LUiz bastos junior</td>
+<td>Antonio Luiz bastos </td>
+<td>Antonio Luiz bastos junior</td>
 </tr>
 
 <tr>
