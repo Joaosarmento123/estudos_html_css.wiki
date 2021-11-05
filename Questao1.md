@@ -26,13 +26,13 @@
 </tr>
 
 <tr>
-<td>Ana alice da silva e Silva </td>
+<td>Ana Alice da Silva e Silva </td>
 <td></td>
 </tr>
 
 <tr>
-<td>Bruna alves pequeno de oliveira </td>
-<td>Bruno de Oliveira fontes</td>
+<td>Bruna Slves Pequeno de Oliveira </td>
+<td>Bruno de Oliveira Fontes</td>
 </tr>
 
 
